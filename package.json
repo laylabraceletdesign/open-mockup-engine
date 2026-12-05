@@ -1,0 +1,52 @@
+{
+  "name": "open-mockup-engine",
+  "version": "0.1.0",
+  "description": "Local, free product mockup generator: composite transparent artwork onto product photos from JSON templates, one image or in batch.",
+  "license": "MIT",
+  "author": "laylabraceletdesign",
+  "homepage": "https://github.com/laylabraceletdesign/open-mockup-engine#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laylabraceletdesign/open-mockup-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/laylabraceletdesign/open-mockup-engine/issues"
+  },
+  "keywords": [
+    "mockup",
+    "product-mockup",
+    "e-commerce",
+    "sharp",
+    "image-composition",
+    "batch",
+    "cli",
+    "print-on-demand"
+  ],
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "openmockup": "bin/openmockup.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "examples": "node scripts/generate-examples.js",
+    "screenshots": "node scripts/generate-screenshots.js"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}

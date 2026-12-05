@@ -1,0 +1,14 @@
+{
+  "name": "Canvas tote bag",
+  "description": "Print area given in percent of the background. Multiply blend lets the canvas weave show through the ink.",
+  "background": "tote-bag-background.png",
+  "placement": {
+    "area": { "x": "32%", "y": "37%", "width": "36%", "height": "40%" },
+    "fit": "contain",
+    "alignY": "top",
+    "blend": "multiply"
+  },
+  "output": {
+    "format": "png"
+  }
+}
